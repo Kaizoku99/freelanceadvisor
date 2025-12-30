@@ -1,0 +1,25 @@
+scripts/check-duplicates.ts(19,41): error TS2345: Argument of type 'FunctionReference<"action", "public", {}, string[], string | undefined>' is not assignable to parameter of type 'FunctionReference<"query">'.
+  Type '"action"' is not assignable to type '"query"'.
+scripts/check-duplicates.ts(29,35): error TS7006: Parameter 'url' implicitly has an 'any' type.
+src/components/ai-elements/confirmation.tsx(100,3): error TS2578: Unused '@ts-expect-error' directive.
+src/components/ai-elements/confirmation.tsx(120,9): error TS2578: Unused '@ts-expect-error' directive.
+src/components/ai-elements/confirmation.tsx(122,9): error TS2578: Unused '@ts-expect-error' directive.
+src/components/ai-elements/confirmation.tsx(144,9): error TS2578: Unused '@ts-expect-error' directive.
+src/components/ai-elements/confirmation.tsx(146,9): error TS2578: Unused '@ts-expect-error' directive.
+src/components/ai-elements/confirmation.tsx(165,3): error TS2578: Unused '@ts-expect-error' directive.
+src/components/ai-elements/message.tsx(83,3): error TS2322: Type '"icon-sm"' is not assignable to type '"default" | "sm" | "lg" | "icon" | null'.
+src/components/ai-elements/message.tsx(252,7): error TS2322: Type '"icon-sm"' is not assignable to type '"default" | "sm" | "lg" | "icon" | null | undefined'.
+src/components/ai-elements/message.tsx(276,7): error TS2322: Type '"icon-sm"' is not assignable to type '"default" | "sm" | "lg" | "icon" | null | undefined'.
+src/components/ai-elements/node.tsx(3,3): error TS2305: Module '"@/components/ui/card"' has no exported member 'CardAction'.
+src/components/ai-elements/plan.tsx(6,3): error TS2305: Module '"@/components/ui/card"' has no exported member 'CardAction'.
+src/components/ai-elements/tool.tsx(43,5): error TS2578: Unused '@ts-expect-error' directive.
+src/components/ai-elements/tool.tsx(54,5): error TS2578: Unused '@ts-expect-error' directive.
+src/components/invoice-template.tsx(447,54): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: PropsWithChildren<ViewProps>): View', gave the following error.
+    Type 'false | { backgroundColor: string; }' is not assignable to type 'Style'.
+      Type 'boolean' is not assignable to type 'Style'.
+        Type 'boolean' is not assignable to type 'MediaQueryStyle'.
+  Overload 2 of 2, '(props: PropsWithChildren<ViewProps>, context: any): View', gave the following error.
+    Type 'false | { backgroundColor: string; }' is not assignable to type 'Style'.
+      Type 'boolean' is not assignable to type 'Style'.
+        Type 'boolean' is not assignable to type 'MediaQueryStyle'.
